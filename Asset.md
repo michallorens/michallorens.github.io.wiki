@@ -1,1 +1,1 @@
-Asset can be any resource owned by a company that produces positive economic value. [home]()
+Asset can be any resource owned by a company that produces positive economic value. [[home]]
