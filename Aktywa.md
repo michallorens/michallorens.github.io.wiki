@@ -1,0 +1,1 @@
+Aktywa to kontrolowane przez [[jednostkę gospodarczą|podmiot gospodarczy]] [[zasoby majątkowe]] o wiarygodnie określonej wartości, uzyskane w wyniku przeszłych zdarzeń, które w przyszłości przyniosą [[korzyści ekonomiczne]]. Razem z [[pasywami|pasywa]] wchodzą w skład [[bilansu|bilans]] jednostki. Aktywa dzielą się na [[stałe|aktywa stałe]] i [[obrotowe|aktywa obrotowe]].
