@@ -4,7 +4,7 @@ Aktywa to kontrolowane przez [[jednostkę gospodarczą|podmiot gospodarczy]] [[z
 
 Środki gospodarcze klasyfikuje się według ich stopnia [[płynności|płynność aktywów]]. Kierując się zasadą wzrastającej płynności jako pierwsze w bilansie należy reprezentować [[aktywa trwałe]], które stosunkowo trudno zamienić na gotówkę w krótkim czasie, następnie bardziej płynne [[aktywa obrotowe]]:
 * majątek trwały
-** [[wartości niematerialne i prawne]]
+ * [[wartości niematerialne i prawne]]
 * . [[rzeczowe aktywa trwałe]]
 * . [[należności długoterminowe]]
 * . [[inwestycje długoterminowe]]
