@@ -1,1 +1,1 @@
-Asset can be any resource owned by a company that produces positive economic value. Assets alongside [[liabilities|liability]] and [[equities|equity]] comprise a company's [[balance sheet]]. Assets can be divided into [[current|current asset]] and [[fixed|fixed asset]].
+Asset can be any resource owned by a company that produces positive economic value. Assets alongside [[liabilities|liability]] and [[equities|equity]] comprise a company's [[balance sheet]]. Assets can be divided into [[tangible|tangible asset]] and [[intangible|intangible asset]].
